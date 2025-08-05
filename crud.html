@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CRUD - Product Management</title>
+  <link rel="stylesheet" href="style.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer"
+    />
+</head>
+<body>
+        <div class="background-shapes">
+
+            <span class="circle" style="top: 30%; left: 80%;"></span>
+            <span class="square" style="top: 15%; left: 40%;"></span>
+            <span class="star" style="top: 65%; left: 10%;"></span>
+
+            <span class="circle" style="top: 85%; left: 50%;"></span>
+            <span class="square" style="top: 45%; left: 60%;"></span>
+            <span class="star" style="top: 25%; left: 25%;"></span>
+        </div>
+
+  <div class="container">
+    <h2>CRUDS<br><span class="parg">Product Management System</span></h2>
+
+    <div class="input-box">
+      <input type="text" placeholder="Title" id="title">
+      <div class="price-row">
+        <input onkeyup="getTotal()" type="number" placeholder="Price" id="price">
+        <input onkeyup="getTotal()" type="number" placeholder="Taxes" id="taxes">
+        <input onkeyup="getTotal()" type="number" placeholder="Ads" id="ads"> 
+        <input onkeyup="getTotal()" type="number" placeholder="Discount" id="discount">
+        <small id="total"></small>
+      </div>
+
+      <input type="number" placeholder="count" id="count">
+      <input type="text" placeholder="Category" id="category">
+      
+      <button class="create" id="submit">Create</button>
+
+    </div>
+        <hr>
+    <div class="search-box">
+      <input onkeyup="serData(this.value)" type="text" placeholder="Search" id="search">
+      <div class="search-buttons">
+        <button onclick="getSmoode(this.id)" id="Bytitle">Search By Title</button>
+        <button onclick="getSmoode(this.id)" id="Bycate">Search By Category</button>
+      </div>
+    </div>
+
+    <div class="delete-all" id="deleteAll"></div>
+
+    <div class="table-box">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Title</th>
+            <th>Price</th>
+            <th>Taxes</th>
+            <th>Ads</th>
+            <th>Discount</th>
+            <th>Total</th>
+            <th>Category</th>
+            <th>Update</th>
+            <th>Delete</th>
+          </tr>
+        </thead>
+        <tbody id="tbody">
+
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+
+    <footer>
+    <p>Developed by < Mahmoud Abdallah Sharaf > , &copy; 2025 All rights reserved.</p>
+
+    <div class="social-icons">
+      <a href="https://www.linkedin.com/in/M7moudAbdallah01/" target="_blank" class="linked"><i class="fab fa-linkedin"></i></a>
+      <a href="https://www.facebook.com/share/1Fk2Tppkp2" target="_blank" class="face"><i class="fab fa-facebook"></i></a>
+      <a href="https://github.com/M7moudAbdallah01" target="_blank"><i class="fab fa-github"></i></a>
+    </div>
+
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
